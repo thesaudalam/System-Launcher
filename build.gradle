@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' version '8.7.3' }
+
+android {
+    namespace 'com.mylauncher'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.mylauncher'
+        minSdk 26
+        targetSdk 35
+        versionCode 1
+        versionName '0.1'
+    }
+}
